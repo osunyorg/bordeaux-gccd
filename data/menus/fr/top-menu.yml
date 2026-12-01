@@ -8,4 +8,11 @@ items:
   new_tab: true
   children: []
   descendants_targets: []
+- title: Alumni
+  slug: alumni
+  target: https://alumni.gccd.iut.u-bordeaux.fr
+  kind: url
+  new_tab: true
+  children: []
+  descendants_targets: []
 
