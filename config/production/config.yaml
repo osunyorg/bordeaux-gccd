@@ -7,6 +7,10 @@ osuny:
   website:
     id: 3cb21853-52c7-4360-8d4b-a3310bb6ed44
 
+## PARAMS
+params:
+  _merge: deep
+  plausible: "gccd.iut.u-bordeaux.fr"
 
 ## LANGUAGE
 defaultContentLanguage: fr
